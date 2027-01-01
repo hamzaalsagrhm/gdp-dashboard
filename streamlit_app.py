@@ -1,16 +1,15 @@
-height=[144,160,187,174,167]
-for height in height:
+height=0
     if height >= 190:
-        print("خربربدينك شنو هاي")
+        st.write("خربربدينك شنو هاي")
     elif height >= 180:
-        print("رووووووووووووووعة")
+          st.write("رووووووووووووووعة")
     elif height >= 175:
-        print("انت كحبة وطوللك كذلك")
+         st.write("انت كحبة وطوللك كذلك")
     elif height >= 170:
-        print("وعع قزم")
+         st.write("وعع قزم")
     elif height >= 165:
-        print("ها العريض")
+         st.write("ها العريض")
     elif height >= 160:
-        print("ها كحبتي")
+         st.write("ها كحبتي")
     else:
-        print("صرمي اطول منك")
+          st.write("صرمي اطول منك")
