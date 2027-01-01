@@ -11,7 +11,7 @@ elif height >= 170:
          st.write("متوسط العالمي واقل من المتوسط بقليل بالعالم الغربي")
 elif height >= 165:
          st.write("اقل من المتوسط")
- elif height >= 160:
+elif height >= 160:
          st.write("اقل من المتوسط بوضوح")
 else:
           st.write("قصير جدا")
