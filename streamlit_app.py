@@ -1,4 +1,6 @@
-height=0
+import streamlit as st
+
+height = st.number_input("ادخل طولك (cm)", min_value=50, max_value=250, value=170)
     if height >= 190:
         st.write("خربربدينك شنو هاي")
     elif height >= 180:
