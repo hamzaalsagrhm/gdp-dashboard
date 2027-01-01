@@ -1,17 +1,17 @@
 import streamlit as st
 
 height = st.number_input("ادخل طولك (cm)", min_value=50, max_value=250, value=170)
-    if height >= 190:
-        st.write("خربربدينك شنو هاي")
-    elif height >= 180:
-          st.write("رووووووووووووووعة")
-    elif height >= 175:
-         st.write("انت كحبة وطوللك كذلك")
-    elif height >= 170:
-         st.write("وعع قزم")
-    elif height >= 165:
-         st.write("ها العريض")
-    elif height >= 160:
-         st.write("ها كحبتي")
-    else:
-          st.write("صرمي اطول منك")
+if height >= 190:
+        st.write("طويل كلش")
+elif height >= 180:
+          st.write("رائع")
+elif height >= 175:
+         st.write("امتوسط")
+elif height >= 170:
+         st.write("متوسط العالمي واقل من المتوسط بقليل بالعالم الغربي")
+elif height >= 165:
+         st.write("اقل من المتوسط")
+ elif height >= 160:
+         st.write("اقل من المتوسط بوضوح")
+else:
+          st.write("قصير جدا")
