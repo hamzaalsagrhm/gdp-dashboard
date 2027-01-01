@@ -1,23 +1,16 @@
-import streamlit as st
-
-height = st.number_input("ادخل طولك (cm)", min_value=50, max_value=250, value=170)
-
-if st.button("احسب"):
+height=[144,160,187,174,167]
+for height in height:
     if height >= 190:
-        st.write("شني شبة")
-    elif height>=185:
-        st.write("تخبل خالي والله العظيم عدا الشقة")
+        print("خربربدينك شنو هاي")
     elif height >= 180:
-        st.write("كلش حلو")
-    elif height>=175:
-        st.write("جماعة السبعينات كلكم تنيجون لكن لابأس")
-    elif height>=170:
-        st.write("وعع قزم")
-    elif height>=165:
-        st.write("ها العريض")
-    elif height>=160:
-        st.write("بعلي فرخ انتة")
-    elif height>=150:
-        st.write("كلك 3 كاشيات تدري بروحك")
+        print("رووووووووووووووعة")
+    elif height >= 175:
+        print("انت كحبة وطوللك كذلك")
+    elif height >= 170:
+        print("وعع قزم")
+    elif height >= 165:
+        print("ها العريض")
+    elif height >= 160:
+        print("ها كحبتي")
     else:
-        st.write("زبي اطول منك")
+        print("صرمي اطول منك")
