@@ -1,6 +1,6 @@
 import streamlit as st
 
-height = st.number_input("دخل طولك هنا هي دثو (cm)", min_value=50, max_value=250, value=170)
+height = st.number_input("دخل طولك هنا هي دثو (cm)", min_value=0, max_value=250, value=170)
 
 if st.button("شوفلنة طولي الله عليك"):
     if height >= 190:
@@ -19,5 +19,7 @@ if st.button("شوفلنة طولي الله عليك"):
         st.write("بعلي فرخ انتة")
     elif height>=150:
         st.write("كلك 3 كاشيات تدري بروحك")
-    else:
+    elif height>=100
         st.write("زبي اطول منك")
+else:
+    st.write("حط طولك الصدكي رب الكواد")
