@@ -19,7 +19,7 @@ if st.button("شوفلنة طولي الله عليك"):
         st.write("بعلي فرخ انتة")
     elif height>=150:
         st.write("كلك 3 كاشيات تدري بروحك")
-    elif height>=100
+    elif height>=100:
         st.write("زبي اطول منك")
     else:
         st.write("حط طولك الصدكي رب الكواد")
